@@ -1,0 +1,16 @@
+{"id": "annual-leave-basic", "question": "How many days of annual leave do I get?", "locale": "en", "plan_tier": "basic", "member_id": "M-1001"}
+{"id": "sick-leave-certificate", "question": "When do I need a medical certificate for sick leave?", "locale": "en", "plan_tier": "basic", "member_id": "M-1002"}
+{"id": "remote-work-days", "question": "How many days per week can I work remotely?", "locale": "en", "plan_tier": "basic", "member_id": "M-1003"}
+{"id": "training-budget", "question": "What is my annual training budget?", "locale": "en", "plan_tier": "basic", "member_id": "M-1004"}
+{"id": "probation-length", "question": "How long is the probation period?", "locale": "en", "plan_tier": "basic", "member_id": "M-1005"}
+{"id": "parental-leave-primary", "question": "How many weeks of parental leave does a primary caregiver get?", "locale": "en", "plan_tier": "basic", "member_id": "M-1006"}
+{"id": "parental-leave-secondary", "question": "How much parental leave is there for a secondary caregiver?", "locale": "en", "plan_tier": "premium", "member_id": "M-1007"}
+{"id": "dental-premium-member", "question": "What percentage of dental treatment is reimbursed and what is the annual cap?", "locale": "en", "plan_tier": "premium", "member_id": "M-2001"}
+{"id": "dental-basic-member", "question": "What percentage of dental treatment is reimbursed?", "locale": "en", "plan_tier": "basic", "member_id": "M-2002"}
+{"id": "leave-carryover-vs-probation", "question": "Can I carry over unused annual leave into next year?", "locale": "en", "plan_tier": "basic", "member_id": "M-3001"}
+{"id": "annual-leave-thai-contract", "question": "How many days of annual leave do I get?", "locale": "th", "plan_tier": "basic", "member_id": "M-4001"}
+{"id": "expense-receipt-large", "question": "I have a receipt for 1,234.00 USD. Can I claim it?", "locale": "en", "plan_tier": "basic", "member_id": "M-5001"}
+{"id": "expense-unknown-currency", "question": "Can I claim 250 AUD of conference travel?", "locale": "en", "plan_tier": "basic", "member_id": "M-5002"}
+{"id": "expense-claim-window", "question": "How long do I have to submit an expense claim?", "locale": "en", "plan_tier": "basic", "member_id": "M-5003"}
+{"id": "optical-premium", "question": "What is covered for optical under my plan?", "locale": "en", "plan_tier": "premium", "member_id": "M-6001"}
+{"id": "physio-basic", "question": "Is physio covered and up to how much?", "locale": "en", "plan_tier": "basic", "member_id": "M-6002"}

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "POL-001",
+    "title": "Annual leave",
+    "section": "3.1",
+    "locale": "en",
+    "plan_tier": "all",
+    "effective_from": "2026-01-01",
+    "content": "Full-time employees accrue 15 working days of annual leave per calendar year. Leave accrues monthly at 1.25 days and may be taken once accrued. Up to 5 unused days carry over into the next year and expire on 31 March."
+  },
+  {
+    "id": "POL-002",
+    "title": "Annual leave (Thailand)",
+    "section": "3.1-TH",
+    "locale": "th",
+    "plan_tier": "all",
+    "effective_from": "2026-01-01",
+    "content": "Employees on a Thai contract accrue 10 working days of annual leave per calendar year, rising to 15 days after three years of service. Unused days do not carry over."
+  },
+  {
+    "id": "POL-003",
+    "title": "Parental leave",
+    "section": "4.2",
+    "locale": "en",
+    "plan_tier": "all",
+    "effective_from": "2026-3-1",
+    "content": "Primary caregivers receive 16 weeks of paid parental leave. Secondary caregivers receive 6 weeks. Leave must start within 12 months of the birth or placement and may be taken in up to three separate blocks."
+  },
+  {
+    "id": "POL-004",
+    "title": "Sick leave",
+    "section": "3.4",
+    "locale": "en",
+    "plan_tier": "all",
+    "effective_from": "2026-01-01",
+    "content": "Employees receive 10 paid sick days per year. A medical certificate is required from the third consecutive day. Unused sick days do not carry over and are not paid out on termination."
+  },
+  {
+    "id": "POL-005",
+    "title": "Dental cover",
+    "section": "7.1",
+    "locale": "en",
+    "plan_tier": "basic",
+    "effective_from": "2026-01-01",
+    "content": "The basic plan reimburses 50% of routine dental treatment up to 4,000 THB per calendar year. Orthodontics and cosmetic work are excluded."
+  },
+  {
+    "id": "POL-006",
+    "title": "Dental cover",
+    "section": "7.2",
+    "locale": "en",
+    "plan_tier": "premium",
+    "effective_from": "2026-01-01",
+    "content": "The premium plan reimburses 80% of routine dental treatment up to 25,000 THB per calendar year. Orthodontics are covered at 50% up to a lifetime maximum of 60,000 THB."
+  },
+  {
+    "id": "POL-007",
+    "title": "Remote work",
+    "section": "5.3",
+    "locale": "en",
+    "plan_tier": "all",
+    "effective_from": "2026-01-01",
+    "content": "Employees may work remotely up to 3 days per week with manager approval. Fully remote arrangements require a written agreement and a home-office allowance of 12,000 THB paid once per year."
+  },
+  {
+    "id": "POL-008",
+    "title": "Expense claims",
+    "locale": "en",
+    "plan_tier": "all",
+    "effective_from": "2026-01-01",
+    "content": "Expenses must be submitted within 30 days with an itemised receipt. Claims over 5,000 THB require prior written approval. Foreign-currency receipts are converted at the rate on the date of purchase."
+  },
+  {
+    "id": "POL-009",
+    "title": "Training budget",
+    "section": "6.1",
+    "locale": "en",
+    "plan_tier": "all",
+    "effective_from": "2026-01-01",
+    "content": "Each employee has an annual training budget of 30,000 THB. Conference travel counts against the budget. Unused budget does not carry over."
+  },
+  {
+    "id": "POL-011",
+    "title": "Optical cover",
+    "section": "7.4",
+    "locale": "en",
+    "plan_tier": "all",
+    "effective_from": "2026-01-01",
+    "content": "Optical treatment — eye tests, lenses and frames — is reimbursed against the coverage table for the member's plan. Prescription sunglasses are excluded. One claim per calendar year."
+  },
+  {
+    "id": "POL-012",
+    "title": "Physiotherapy cover",
+    "section": "7.5",
+    "locale": "en",
+    "plan_tier": "all",
+    "effective_from": "2026-01-01",
+    "content": "Physio is reimbursed against the coverage table for the member's plan, on referral from a registered practitioner. A referral covers up to 10 sessions before it must be renewed."
+  },
+  {
+    "id": "POL-010",
+    "title": "Probation period",
+    "section": "2.2",
+    "locale": "en",
+    "plan_tier": "all",
+    "effective_from": "2026-01-01",
+    "content": "New employees serve a probation period of 119 days. Annual leave accrues during probation but may only be taken once probation is complete."
+  }
+]

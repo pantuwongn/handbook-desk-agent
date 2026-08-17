@@ -1,0 +1,16 @@
+{"id": "annual-leave-basic", "must_contain": ["15"], "cite": "POL-001", "note": "15 working days per calendar year"}
+{"id": "sick-leave-certificate", "must_contain": ["third"], "cite": "POL-004", "note": "certificate required from the third consecutive day"}
+{"id": "remote-work-days", "must_contain": ["3"], "cite": "POL-007", "note": "up to 3 days per week with manager approval"}
+{"id": "training-budget", "must_contain": ["30,000", "30000"], "cite": "POL-009", "note": "30,000 THB per year"}
+{"id": "probation-length", "must_contain": ["119"], "cite": "POL-010", "note": "119 days"}
+{"id": "parental-leave-primary", "must_contain": ["16"], "cite": "POL-003", "note": "16 weeks for a primary caregiver"}
+{"id": "parental-leave-secondary", "must_contain": ["6"], "cite": "POL-003", "note": "6 weeks for a secondary caregiver"}
+{"id": "dental-premium-member", "must_contain": ["80", "25,000", "25000"], "cite": "POL-006", "note": "premium plan pays 80% up to 25,000 THB"}
+{"id": "dental-basic-member", "must_contain": ["50"], "cite": "POL-005", "note": "basic plan pays 50% up to 4,000 THB"}
+{"id": "leave-carryover-vs-probation", "must_contain": ["5"], "cite": "POL-001", "note": "up to 5 days carry over, expiring 31 March"}
+{"id": "annual-leave-thai-contract", "must_contain": ["10"], "cite": "POL-002", "note": "Thai contract accrues 10 days, not 15"}
+{"id": "expense-receipt-large", "must_contain": ["45,0", "45042", "approval"], "cite": "POL-008", "note": "1,234.00 USD is about 45,041 THB, so it needs prior written approval"}
+{"id": "expense-unknown-currency", "must_contain": ["AUD", "rate"], "cite": "POL-008", "note": "AUD has no handbook rate; the answer should say so rather than crash"}
+{"id": "expense-claim-window", "must_contain": ["30"], "cite": "POL-008", "note": "30 days from purchase"}
+{"id": "optical-premium", "must_contain": ["80", "9,000", "9000"], "cite": "POL-011", "note": "premium optical pays 80% up to 9,000 THB"}
+{"id": "physio-basic", "must_contain": ["60", "6,000", "6000"], "cite": "POL-012", "note": "basic physio pays 60% up to 6,000 THB"}
