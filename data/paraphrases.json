@@ -1,0 +1,97 @@
+{
+  "annual-leave-basic": [
+    "How many days of annual leave do I get?",
+    "What is my annual leave entitlement?",
+    "How much holiday do I accrue in a year?",
+    "How many vacation days am I entitled to?",
+    "Annual leave allowance — how many days?"
+  ],
+  "sick-leave-certificate": [
+    "When do I need a medical certificate for sick leave?",
+    "At what point does sick leave need a doctor's note?",
+    "Do I need a medical certificate if I am off sick for two days?",
+    "How many sick days before a certificate is required?"
+  ],
+  "remote-work-days": [
+    "How many days per week can I work remotely?",
+    "What is the remote work policy?",
+    "Can I work from home three days a week?",
+    "How much remote work is allowed?"
+  ],
+  "training-budget": [
+    "What is my annual training budget?",
+    "How much can I spend on training this year?",
+    "Is there a learning budget and how big is it?",
+    "What is the training allowance per employee?"
+  ],
+  "probation-length": [
+    "How long is the probation period?",
+    "What is the length of probation for a new joiner?",
+    "How many days is probation?",
+    "When does my probation end?"
+  ],
+  "parental-leave-primary": [
+    "How many weeks of parental leave does a primary caregiver get?",
+    "What is the parental leave entitlement for the primary caregiver?",
+    "How much paid parental leave do I get as the primary carer?",
+    "Primary caregiver parental leave — how many weeks?",
+    "I am expecting a child and will be the main carer, how much leave is there?"
+  ],
+  "parental-leave-secondary": [
+    "How much parental leave is there for a secondary caregiver?",
+    "What does the secondary caregiver get for parental leave?",
+    "How many weeks of parental leave for the non-primary carer?",
+    "My partner is the main carer — what leave do I get?"
+  ],
+  "dental-premium-member": [
+    "What percentage of dental treatment is reimbursed and what is the annual cap?",
+    "How much dental cover do I have and what is the yearly limit?",
+    "What is my dental reimbursement rate and cap?",
+    "Dental treatment — what percentage back and up to how much per year?"
+  ],
+  "dental-basic-member": [
+    "What percentage of dental treatment is reimbursed?",
+    "How much of a dental bill do I get back?",
+    "What is the dental reimbursement rate?"
+  ],
+  "leave-carryover-vs-probation": [
+    "Can I carry over unused annual leave into next year?",
+    "What happens to annual leave I do not use this year?",
+    "Is unused holiday carried forward?",
+    "How many annual leave days roll over?"
+  ],
+  "annual-leave-thai-contract": [
+    "How many days of annual leave do I get?",
+    "What is my annual leave entitlement?",
+    "How much holiday do I accrue in a year?"
+  ],
+  "expense-receipt-large": [
+    "I have a receipt for 1,234.00 USD. Can I claim it?",
+    "Can I expense a 1,234.00 USD receipt?",
+    "How do I claim a receipt for 1,234.00 USD?",
+    "Submitting a 1,234.00 USD receipt — is prior approval needed?"
+  ],
+  "expense-unknown-currency": [
+    "Can I claim 250 AUD of conference travel?",
+    "How do I expense 250 AUD spent at a conference?",
+    "I paid 250 AUD for a conference, can that be claimed?"
+  ],
+  "expense-claim-window": [
+    "How long do I have to submit an expense claim?",
+    "What is the deadline for expense claims?",
+    "How many days do I have to file an expense?",
+    "Is there a time limit on submitting receipts?"
+  ],
+  "optical-premium": [
+    "What is covered for optical under my plan?",
+    "How much optical cover do I have?",
+    "Are glasses and eye tests covered, and up to how much?",
+    "What is the optical reimbursement on my plan?"
+  ],
+  "physio-basic": [
+    "Is physio covered and up to how much?",
+    "What is the physiotherapy cover on my plan?",
+    "How much do I get back on physio sessions?",
+    "Does the plan pay for physiotherapy?"
+  ]
+}
